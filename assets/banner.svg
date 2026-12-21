@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b35"/><stop offset="1" stop-color="#123d49"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8adbd4" stroke-opacity=".09"/></pattern>
+  </defs>
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#grid)"/>
+  <g fill="none" stroke="#50d8c5" stroke-width="2" opacity=".75">
+    <path d="M790 240 L850 174 L910 205 L975 108 L1040 146 L1110 65"/>
+    <path d="M790 270 L850 218 L910 241 L975 164 L1040 190 L1110 120"/>
+    <path d="M790 240 V270 M850 174 V218 M910 205 V241 M975 108 V164 M1040 146 V190 M1110 65 V120"/>
+  </g>
+  <g fill="#78f0dc"><circle cx="790" cy="240" r="5"/><circle cx="850" cy="174" r="5"/><circle cx="910" cy="205" r="5"/><circle cx="975" cy="108" r="5"/><circle cx="1040" cy="146" r="5"/><circle cx="1110" cy="65" r="5"/></g>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="62" y="71" fill="#78f0dc" font-size="18" letter-spacing="4">DATA ENGINEERING</text>
+    <text x="58" y="153" fill="#ffffff" font-size="68" font-weight="700">Ehab Farid</text>
+    <text x="62" y="204" fill="#d5e9ed" font-size="27">Data Engineer | Analytics &amp; Warehousing</text>
+    <path d="M62 233 H680" stroke="#50d8c5" stroke-width="2"/>
+    <text x="62" y="278" fill="#a9c8d0" font-size="21">Python  /  SQL  /  dbt  /  Snowflake  /  Power BI</text>
+  </g>
+</svg>
