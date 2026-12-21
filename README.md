@@ -37,18 +37,35 @@ I enjoy working across ingestion, transformation, orchestration, and visualizati
 
 - Developed an interactive dashboard with measures for revenue, sales trends, retention, and churn.
 
-## Technical toolkit
+## Tech Stack & Skills Overview
 
-| Area | Tools and skills |
-| --- | --- |
-| Programming | Python, SQL, Bash, Pandas, NumPy |
-| Warehousing | Snowflake, SQL Server, PostgreSQL, Microsoft Fabric, SSIS |
-| Transformation | dbt, ETL/ELT, dimensional modeling, data quality |
-| Orchestration | Apache Airflow |
-| Big data | Spark, Spark Structured Streaming, Hadoop, Kafka |
-| Analytics | Power BI, DAX, Excel |
-| Other tools | MongoDB, AWS, Docker, Git, Linux |
-| Formats | CSV, JSON, Parquet |
+### Programming
+
+![​Python](https://img.shields.io/badge/Python-306998?style=for-the-badge) ![​SQL](https://img.shields.io/badge/SQL-306998?style=for-the-badge) ![​Bash](https://img.shields.io/badge/Bash-306998?style=for-the-badge) ![​Pandas](https://img.shields.io/badge/Pandas-306998?style=for-the-badge) ![​NumPy](https://img.shields.io/badge/NumPy-306998?style=for-the-badge)
+
+### Data Engineering & Big Data
+
+![​Kafka](https://img.shields.io/badge/Kafka-6A4C93?style=for-the-badge) ![​Spark](https://img.shields.io/badge/Spark-6A4C93?style=for-the-badge) ![​PySpark](https://img.shields.io/badge/PySpark-6A4C93?style=for-the-badge) ![​Hadoop](https://img.shields.io/badge/Hadoop-6A4C93?style=for-the-badge) ![​Spark Structured Streaming](https://img.shields.io/badge/Spark_Structured_Streaming-6A4C93?style=for-the-badge)
+
+### Databases & Data Modeling
+
+![​SQL Server](https://img.shields.io/badge/SQL_Server-246A9B?style=for-the-badge) ![​PostgreSQL](https://img.shields.io/badge/PostgreSQL-246A9B?style=for-the-badge) ![​MongoDB](https://img.shields.io/badge/MongoDB-246A9B?style=for-the-badge) ![​Snowflake](https://img.shields.io/badge/Snowflake-246A9B?style=for-the-badge) ![​ClickHouse](https://img.shields.io/badge/ClickHouse-246A9B?style=for-the-badge) ![​Dimensional Modeling](https://img.shields.io/badge/Dimensional_Modeling-246A9B?style=for-the-badge)
+
+### Data Pipeline & ETL/ELT
+
+![​Airflow](https://img.shields.io/badge/Airflow-087E8B?style=for-the-badge) ![​dbt](https://img.shields.io/badge/dbt-087E8B?style=for-the-badge) ![​SSIS](https://img.shields.io/badge/SSIS-087E8B?style=for-the-badge) ![​Debezium](https://img.shields.io/badge/Debezium-087E8B?style=for-the-badge) ![​ETL/ELT](https://img.shields.io/badge/ETL%2FELT-087E8B?style=for-the-badge) ![​Workflow Automation](https://img.shields.io/badge/Workflow_Automation-087E8B?style=for-the-badge)
+
+### Cloud & DevOps
+
+![​Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-B76522?style=for-the-badge) ![​AWS](https://img.shields.io/badge/AWS-B76522?style=for-the-badge) ![​Docker](https://img.shields.io/badge/Docker-B76522?style=for-the-badge) ![​Git](https://img.shields.io/badge/Git-B76522?style=for-the-badge) ![​GitHub](https://img.shields.io/badge/GitHub-B76522?style=for-the-badge) ![​Linux](https://img.shields.io/badge/Linux-B76522?style=for-the-badge)
+
+### Storage & Formats
+
+![​Amazon S3](https://img.shields.io/badge/Amazon_S3-476C85?style=for-the-badge) ![​CSV](https://img.shields.io/badge/CSV-476C85?style=for-the-badge) ![​JSON](https://img.shields.io/badge/JSON-476C85?style=for-the-badge) ![​Parquet](https://img.shields.io/badge/Parquet-476C85?style=for-the-badge)
+
+### Monitoring & BI
+
+![​Grafana](https://img.shields.io/badge/Grafana-18756D?style=for-the-badge) ![​Power BI](https://img.shields.io/badge/Power_BI-18756D?style=for-the-badge) ![​DAX](https://img.shields.io/badge/DAX-18756D?style=for-the-badge) ![​Data Quality & Validation](https://img.shields.io/badge/Data_Quality_%26_Validation-18756D?style=for-the-badge) ![​Excel](https://img.shields.io/badge/Excel-18756D?style=for-the-badge)
 
 ## Education & training
 
